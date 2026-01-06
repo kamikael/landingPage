@@ -2,6 +2,6 @@ import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react-swc'
 
 export default defineConfig({
-  base: '/kami-portefolio/', // 👈 nom EXACT de ton repo GitHub
+  base: '/', // 👈 nom EXACT de ton repo GitHub
   plugins: [react()],
 })
