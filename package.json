@@ -1,7 +1,7 @@
 {
-  "name": "site-agence",
+  "name": "landingPage",
   "private": true,
-  "homepage": "https://www.infinityagence.linkpc.net",
+  "homepage": "https://rabiai-formulaire.is-a.dev",
   "version": "0.0.0",
   "type": "module",
   "scripts": {
